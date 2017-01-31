@@ -13,7 +13,9 @@ Top 20 offensive players, based on overall yardage, in the following positions w
 * Top 10 defensive players based off number of interceptions were selected.
 * Statistics are up to date as of the final week 13 Monday night game.
 
-	
+# ERD
+
+![NFL DB ER Diagram]([[https://github.com/pto3/repository/DB/master/img/db.png)	
 
 # Database Requirements Specifications:
 
