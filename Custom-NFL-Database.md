@@ -49,8 +49,3 @@ There are generally 16 nfl games per week, excluding bye weeks. Every one of the
 The owner table will give a unique id to each owner in the league as well as store the first and last name of each owner. The owner table is associated with the team entity and has a one to many relationship with this table.
 
 
-**## ERD**
-
-
-
-
