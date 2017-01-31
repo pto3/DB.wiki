@@ -9,9 +9,9 @@ The purpose of this database is to store the statistics of teams and players in 
 Top 20 offensive players, based on overall yardage, in the following statistics were selected: 
  - QB, RB, WR, and TE.
 
-Top 10 defensive players based off number of sacks were selected.
-Top 10 defensive players based off number of interceptions were selected.
-Statistics are up to date as of the final week 13 Monday night game.
+* Top 10 defensive players based off number of sacks were selected.
+* Top 10 defensive players based off number of interceptions were selected.
+* Statistics are up to date as of the final week 13 Monday night game.
 
 	
 
