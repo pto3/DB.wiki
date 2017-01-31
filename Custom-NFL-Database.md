@@ -1,4 +1,4 @@
-**## General Purpose:**
+# General Purpose:
 	
 There are around 1,696 players in the NFL; each and everyone of those players are assigned to a team. There are 32 teams, and each team is assigned to a division and a conference. Each team also has an owner.
 
@@ -15,7 +15,7 @@ Statistics are up to date as of the final week 13 Monday night game.
 
 	
 
-**## Database Requirements Specifications:**
+# Database Requirements Specifications:
 
 ### Team -
 	
