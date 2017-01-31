@@ -6,7 +6,7 @@ The purpose of this database is to store the statistics of teams and players in 
 
 ## Conditions: 
 
-Top 20 offensive players, based on overall yardage, in the following statistics were selected: 
+Top 20 offensive players, based on overall yardage, in the following positions were selected: 
  - QB, RB, WR, and TE.
 
 * Top 10 defensive players based off number of sacks were selected.
