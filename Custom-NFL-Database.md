@@ -15,7 +15,7 @@ Top 20 offensive players, based on overall yardage, in the following positions w
 
 # ERD
 
-![NFL DB ER Diagram]([[https://github.com/pto3/repository/DB/master/img/db.png)	
+![NFL Database ER Diagram](https://github.com/pto3/DB/blob/master/erd.png)	
 
 # Database Requirements Specifications:
 
